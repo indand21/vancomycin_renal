@@ -1,0 +1,6 @@
+From,To,Added,MdAPE_gain_pp,gain_lo,gain_hi,CI_excludes_zero
+Panel_A_SCr_only,Panel_B_SCr_Day0CysC,add Day-0 cystatin C + muscle proxy,6.2980489946290295,3.812547798827091,8.772049542150283,True
+Panel_B_SCr_Day0CysC,Panel_C1_SCr_AltDayCysC,add cystatin C on Days 2 and 4,1.6266524246021117,-0.2913930085780253,3.4171184941754036,False
+Panel_C1_SCr_AltDayCysC,Panel_C2_SCr_DailyCysC,alternate-day -> daily cystatin C,0.2805816983201872,-0.3784989625414338,1.0354868347272095,False
+Panel_C1_SCr_AltDayCysC,Panel_D_AltCysC_Day1Urine,add one Day-1 timed 6-h urine creatinine,0.9759071980079188,0.14082752546547753,2.1474633752851036,True
+Panel_D_AltCysC_Day1Urine,Panel_E_Full,daily cystatin C + second urine collection,0.07788357458842654,-1.0844833628538164,1.3888513331469374,False

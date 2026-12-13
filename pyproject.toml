@@ -1,0 +1,26 @@
+[project]
+name = "vancomycin-renal"
+version = "1.0.0"
+description = "Latent renal-state model for vancomycin dosing decision support (research prototype; not for clinical use)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+bayes = ["numpyro>=0.15", "jax>=0.4.30"]   # independent full-Bayes check (module1/bayes_check.py)
+
+[tool.setuptools]
+packages = ["module1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "--basetemp=.pytest_tmp"

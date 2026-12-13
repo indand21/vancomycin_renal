@@ -1,0 +1,56 @@
+Scenario,Hypothesis,Model,Verdict,Support_pct,Hardest_comparator,dMdAPE_pp_vs_hardest,dMdAPE_lo,dMdAPE_hi
+Nominal,H1a,Panel_D_AltCysC_Day1Urine,MET,98.4,Tier3c_Ullah_CrODE,2.4028178843406227,0.48400831280031226,4.346863932812651
+Nominal,H1a,Panel_C1_SCr_AltDayCysC,MET AT POINT ESTIMATE ONLY (not robust to resampling),85.5,Tier3c_Ullah_CrODE,1.426910686332704,-1.0196783359614927,3.399437212104237
+Nominal,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,19.407100725026325,15.840890392277718,22.85213490664071
+Nominal,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,17.601889759460814,13.729543279273187,21.838184206152672
+Nominal,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,12.400404898618696,9.034093409348543,16.03095812812183
+Cr_generation_-20pct,H1a,Panel_D_AltCysC_Day1Urine,NOT MET AT POINT ESTIMATE (resampling does not exclude it),44.5,Tier3c_Ullah_CrODE,1.7242034151076844,-0.25707419280276395,3.7095402005931435
+Cr_generation_-20pct,H1a,Panel_C1_SCr_AltDayCysC,NOT MET,3.5999999999999996,Tier3c_Ullah_CrODE,-0.24178621822585988,-2.804118660898416,1.7383191272721432
+Cr_generation_-20pct,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,21.89122101939092,18.478774026184414,24.426275179763213
+Cr_generation_-20pct,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,19.601837820603578,16.717970186508,23.732548623933006
+Cr_generation_-20pct,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,13.547552917129146,10.452694997729738,16.769259643602098
+Cr_generation_+20pct,H1a,Panel_D_AltCysC_Day1Urine,MET,98.4,Tier3c_Ullah_CrODE,1.8028763407458062,-0.5444379074721671,3.7854255024654266
+Cr_generation_+20pct,H1a,Panel_C1_SCr_AltDayCysC,NOT MET AT POINT ESTIMATE (resampling does not exclude it),48.199999999999996,Tier3c_Ullah_CrODE,1.028821267778465,-1.3664112474994323,3.282021141082661
+Cr_generation_+20pct,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,16.98397926276322,14.244764119607956,20.935915377968065
+Cr_generation_+20pct,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,14.071303183769093,11.111617110939365,18.97471382807686
+Cr_generation_+20pct,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,12.007698915056569,8.714371888750891,15.11763109485412
+CysC_nonGFR_production_+20pct,H1a,Panel_D_AltCysC_Day1Urine,MET AT POINT ESTIMATE ONLY (not robust to resampling),81.8,Tier3c_Ullah_CrODE,1.5889516200943117,-0.6518816916928575,3.5375313481822968
+CysC_nonGFR_production_+20pct,H1a,Panel_C1_SCr_AltDayCysC,NOT MET AT POINT ESTIMATE (resampling does not exclude it),40.400000000000006,Tier3c_Ullah_CrODE,1.0772559558006751,-1.0773227844886504,3.1906127834409252
+CysC_nonGFR_production_+20pct,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,20.407167393697947,17.0030500413861,23.93582186826371
+CysC_nonGFR_production_+20pct,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,17.928632098385755,14.060203776023616,22.153286713620645
+CysC_nonGFR_production_+20pct,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,14.422867141890457,11.276693186027043,17.860731403552812
+CysC_nonrenal_CL_-30pct,H1a,Panel_D_AltCysC_Day1Urine,MET,98.7,Tier3c_Ullah_CrODE,2.5925508715626204,0.6954888905678174,4.455886225497226
+CysC_nonrenal_CL_-30pct,H1a,Panel_C1_SCr_AltDayCysC,MET AT POINT ESTIMATE ONLY (not robust to resampling),85.7,Tier3c_Ullah_CrODE,1.5688889992511523,-0.5389989054002935,3.5277562426068347
+CysC_nonrenal_CL_-30pct,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,20.35358687565154,16.635717181275936,23.75808058340694
+CysC_nonrenal_CL_-30pct,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,18.11043871732604,14.036444794926682,22.288062503356773
+CysC_nonrenal_CL_-30pct,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,13.341958240994856,9.831107048017323,17.208788182165616
+Secretion_law_weaker_flatter,H1a,Panel_D_AltCysC_Day1Urine,MET,99.7,Tier3c_Ullah_CrODE,2.3330668572292392,0.0924572320239168,4.348330150859444
+Secretion_law_weaker_flatter,H1a,Panel_C1_SCr_AltDayCysC,MET AT POINT ESTIMATE ONLY (not robust to resampling),94.5,Tier3c_Ullah_CrODE,1.3524934886173785,-1.0489117661524963,3.5748748424437258
+Secretion_law_weaker_flatter,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,18.289183727782785,15.017373710334848,22.19457132681938
+Secretion_law_weaker_flatter,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,16.292861418266874,12.580672488199305,20.435482699311894
+Secretion_law_weaker_flatter,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,12.554195865638363,8.722266587170605,16.136249044070667
+Noisy_assays_x1.6_and_charted_fluid_error,H1a,Panel_D_AltCysC_Day1Urine,MET,97.89999999999999,Tier2a_CKDEPI_CrCysC,3.246856771230606,1.0978898706894031,5.282158530412857
+Noisy_assays_x1.6_and_charted_fluid_error,H1a,Panel_C1_SCr_AltDayCysC,MET,98.0,Tier2a_CKDEPI_CrCysC,2.4974542585906754,0.3894687564348338,4.4012940651704815
+Noisy_assays_x1.6_and_charted_fluid_error,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,17.79119262523823,14.88811389519407,21.501728101699058
+Noisy_assays_x1.6_and_charted_fluid_error,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,16.13584868970809,12.395488896771946,20.904015459910518
+Noisy_assays_x1.6_and_charted_fluid_error,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,13.552045927316449,9.977196024446318,16.386362971554536
+Vanc_kappa_-15pct,H1a,Panel_D_AltCysC_Day1Urine,NOT MET,2.6,Tier3c_Ullah_CrODE,-0.017526560152729687,-1.7146101225055232,1.5971812666029799
+Vanc_kappa_-15pct,H1a,Panel_C1_SCr_AltDayCysC,NOT MET,0.3,Tier3c_Ullah_CrODE,-1.507288886896017,-3.336023941700157,0.7882750338193858
+Vanc_kappa_-15pct,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,15.313696132638377,11.733631525691305,19.155492971012425
+Vanc_kappa_-15pct,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,14.893980742433916,10.878281426003179,18.518686542440967
+Vanc_kappa_-15pct,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,8.938382529406269,5.3570102335575065,11.949213320134225
+PipTazo_block_80pct,H1a,Panel_D_AltCysC_Day1Urine,MET,99.8,Tier3c_Ullah_CrODE,2.7164920565532267,0.7947256572237783,4.445181271123893
+PipTazo_block_80pct,H1a,Panel_C1_SCr_AltDayCysC,MET AT POINT ESTIMATE ONLY (not robust to resampling),91.0,Tier3c_Ullah_CrODE,1.7138617109917043,-0.39366890326390425,3.511431431101871
+PipTazo_block_80pct,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,19.318699930236374,15.411527220965782,23.279482726092883
+PipTazo_block_80pct,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,17.499315849085665,13.486061911180318,21.501903545973498
+PipTazo_block_80pct,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,12.87785368804435,9.855637200823612,16.09004736916978
+Combined_adverse,H1a,Panel_D_AltCysC_Day1Urine,NOT MET AT POINT ESTIMATE (resampling does not exclude it),22.400000000000002,Tier2a_CKDEPI_CrCysC,0.6135842174213071,-1.2999803981904898,2.983981618840525
+Combined_adverse,H1a,Panel_C1_SCr_AltDayCysC,NOT MET,0.3,Tier2a_CKDEPI_CrCysC,-0.4037384812215503,-2.744552402218496,2.0866560946473545
+Combined_adverse,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,19.468953114027414,15.27963315473299,23.004024752200024
+Combined_adverse,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,18.149338685357883,14.19452629274511,21.890279952540286
+Combined_adverse,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,14.855402937764953,10.319793337219057,17.236586099882633
+Representative_case_mix,H1a,Panel_D_AltCysC_Day1Urine,MET,96.6,Tier3c_Ullah_CrODE,1.8361644238565944,-0.14235843119688535,3.955573599009113
+Representative_case_mix,H1a,Panel_C1_SCr_AltDayCysC,NOT MET AT POINT ESTIMATE (resampling does not exclude it),43.3,Tier3c_Ullah_CrODE,0.9584081643372464,-1.3739484219203273,2.860423889530674
+Representative_case_mix,H1b PRIMARY (real time: data up to each sample),Module1b_AltCysC_TDM_RealTime,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_RealTime,15.473575802900989,11.472209670257207,19.449851621733707
+Representative_case_mix,H1b (retrospective: biomarkers to Day 5),Module1b_AltCysC_TDM,MET,100.0,Tier4b_MAP_SCrUpdatedTDM,12.014702194932006,8.23703605494385,16.4553393680271
+Representative_case_mix,H1b secondary (48-h forecast: nothing after 48 h),Module1b_AltCysC_TDM_Forecast48h,MET,100.0,Tier4b_MAP_SCrUpdatedTDM_Forecast48h,9.005978044417148,5.4925046798719235,12.56126641678495

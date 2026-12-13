@@ -1,0 +1,8 @@
+Contrast,MdAPE_gain_pp,gain_lo,gain_hi,CI_excludes_zero
+Pre-TDM: Module 1a (calibrated) vs CKD-EPI Cr-CysC on the same calibrated PK backbone,5.174424364297963,1.939686172094872,9.002837125569803,True
+Pre-TDM: Module 1a calibrated vs Module 1a at literature priors,10.528811809896563,8.386570807474437,13.112011283698138,True
+Days 3-5 REAL TIME (data up to each sample): Module 1b vs SCr-updated MAP TDM,17.07030295395815,8.482021199312918,21.75590809842927,True
+Days 3-5 REAL TIME (data up to each sample): Module 1b vs static MAP TDM,23.19780899737183,16.14538052317819,29.061194510547708,True
+Days 3-5 retrospective (biomarkers through Day 5): Module 1b vs SCr-updated MAP TDM,13.284235624466415,7.464228228125927,19.813450333496466,True
+Days 3-5 TRUE FORECAST (nothing after 48 h): Module 1b vs SCr-updated MAP TDM,7.361706278824062,1.915073400717226,12.710179926814078,True
+Days 3-5 TRUE FORECAST (nothing after 48 h): Module 1b vs static MAP TDM,10.932546286471617,4.612842830185112,17.56758849288991,True

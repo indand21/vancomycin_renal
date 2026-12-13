@@ -1,0 +1,51 @@
+Fault,What_happened_in_the_file,Outcome,Consequence,Loader_says
+height_in_metres,Height entered in metres (1.73) instead of cm,REPORTED,patient not loaded,height_cm = 1.73 is outside 120-220 cm (entered in metres or inches?)
+weight_in_pounds,Weight entered in pounds (330) instead of kg,REPORTED,patient not loaded,"dry_weight_kg = 330 is outside 25-250 kg (entered in pounds, or a typing slip?)"
+weight_missing,Weight left blank,REPORTED,patient not loaded,dry_weight_kg is missing or not a number (nan)
+age_missing,Age left blank,REPORTED,patient not loaded,age_yr is missing or not a number (nan)
+age_in_months,Age entered as 600 (months?),REPORTED,patient not loaded,age_yr = 600 is not a plausible age in years
+sex_coded_numeric,Sex coded 1/2 instead of M/F,REPORTED,patient not loaded,sex code '2' is not recognised (use M or F)
+sex_blank,Sex left blank,REPORTED,patient not loaded,sex code nan is not recognised (use M or F)
+duplicate_patient_row,The same patient appears twice in patients.csv,REPORTED,"handled, logged",2 identical rows for this patient
+muscle_proxy_unknown_type,Muscle proxy type spelled differently ('MUAC'),REPORTED,"used, flagged for checking","muscle_proxy_type 'MUAC' is not one of ['L3_SMA_cm2', 'L3_SMI_cm2_m2', 'MUAC_cm', 'calf_cm', 'ratio']"
+muscle_proxy_in_mm,Mid-arm circumference entered in mm (240),REPORTED,"used, flagged for checking","muscle_proxy_value 240 (MUAC_cm) is 9.23 times the reference, outside 0.35-1.65 (wrong unit?)"
+lab_value_less_than_sign,Creatinine reported as '<0.2',REPORTED,row or value not used,scr_mg_dL reported as below a limit ('<0.2')
+lab_value_decimal_comma,"Vancomycin level typed with a decimal comma ('18,4')",REPORTED,"handled, logged","vanc_mg_L value written with a decimal comma ('18,4')"
+lab_value_text,Cystatin C cell contains 'haemolysed',REPORTED,row or value not used,cysc_mg_L value is not a number ('haemolysed')
+scr_umol_labelled_mg_dl,Creatinine in umol/L entered under the mg/dL label (e.g. 88),REPORTED,row or value not used,"creatinine 88 under scr_mg_dL is 88 mg/dL, outside 0.05-20 (mg/dL and umol/L confused?); Implausible_SCr_88.00"
+all_scr_umol_labelled_mg_dl,Every creatinine of a patient is in umol/L under the mg/dL label,REPORTED,patient not loaded,"no baseline creatinine (none at or before 6 h); creatinine 31.8312 under scr_mg_dL is 31.8 mg/dL, outside 0.05-20 (mg/dL and umol/L confused?)"
+albumin_g_dl_labelled_g_l,Albumin in g/dL entered under the g/L label (2.6),REPORTED,row or value not used,"albumin 3.9 under alb_g_L is 3.9 g/L, outside 8-60 (g/L and g/dL confused?)"
+vanc_level_thousandfold,Vancomycin level entered in ng/mL-style units (18400),REPORTED,row or value not used,"vancomycin 18400 mg/L is outside 0.5-150 (wrong unit, or below the limit?)"
+analyte_name_variant,Analyte written 'Creatinine' instead of the contract name,REPORTED,row or value not used,"analyte name 'Creatinine' is not in the data contract (1 row(s)); expected one of ['scr_mg_dl', 'scr_umol_l', 'cysc_mg_l', 'alb_g_l', 'alb_g_dl', 'cfb_l', 'cfb_ml', 'vanc_mg_l']"
+all_vanc_analyte_variant,All vancomycin levels of a patient labelled 'vancomycin',REPORTED,patient not loaded,"fewer than two usable vancomycin concentrations (0); analyte name 'vancomycin' is not in the data contract (9 row(s)); expected one of ['scr_mg_dl', 'scr_umol_l', 'cysc_mg_l', 'alb_g_l', 'alb_g_dl', 'cfb_l', 'cfb_ml', 'vanc_mg_l']"
+duplicate_lab_row,A creatinine row entered twice,REPORTED,"handled, logged",scr_mg_dL = 0.34 at 24 h appears more than once
+conflicting_values_same_time,Two different creatinine values at the same time,REPORTED,"used, flagged for checking","2 different creatinine values at 24 h (3.4, 39 mg/L)"
+duplicate_vanc_level,A vancomycin level entered twice,REPORTED,"handled, logged",vanc_mg_L = 13.58 at 6 h appears more than once
+lab_time_missing,Sampling time left blank for a vancomycin level,REPORTED,row or value not used,vanc_mg_L = 13.58 has a time that is missing or not a number of hours (nan)
+lab_time_clock_string,Sampling time given as a clock time ('14:30'),REPORTED,row or value not used,vanc_mg_L = 13.58 has a time that is missing or not a number of hours ('14:30')
+lab_time_negative,Baseline creatinine drawn 6 h before the first dose (time -6),REPORTED,"handled, logged",creatinine drawn at -6 h (before the first dose)
+lab_time_far_before,A creatinine from 5 days before the first dose (time -120),REPORTED,row or value not used,creatinine at -120 h is more than 24 h before the first dose
+times_in_days,All sampling times of a patient entered in days instead of hours,REPORTED,"used, flagged for checking",every sampling time is at or before 5 h although dosing runs to 108 h (times entered in days?)
+vanc_level_before_first_dose,A vancomycin level timed before any dose was given,REPORTED,row or value not used,vancomycin 24.72 mg/L at 2 h is before the first recorded dose (30 h): a dose is missing or the times are on different clocks; vancomycin 13.58 mg/L at 6 h is before the first recorded dose (30 h): a dose is missing or the times are on different clocks
+first_dose_not_at_zero,"Time zero is ICU admission, so the first dose starts at 9 h and labs are on that clock too",REPORTED,patient not loaded,"no baseline creatinine (none at or before 6 h); the first dose starts at 9 h; time zero must be the start of the first dose, so either an earlier dose is missing or this patient's times are on another clock"
+dose_in_grams,Dose entered in grams (1.0) instead of mg,REPORTED,patient not loaded,"dose of 1.5 mg at 0 h is outside 100-4000 mg (entered in grams, or a typing slip?); dose of 1 mg at 12 h is outside 100-4000 mg (entered in grams, or a typing slip?); dose of 1 mg at 24 h is outside 100-4000 mg (entered in grams, or a typing slip?); dose of 1 "
+dose_tenfold,One dose entered as 10000 mg,REPORTED,patient not loaded,"dose of 10000 mg at 0 h is outside 100-4000 mg (entered in grams, or a typing slip?)"
+duplicate_dose_row,A dose row entered twice,REPORTED,"used, flagged for checking",the dose of 1500 mg at 0 h appears more than once
+dose_time_missing,Start time of a dose left blank,REPORTED,patient not loaded,"a dose row has a missing or non-numeric start time, duration or dose (start nan, duration '1.0', dose '1500.0')"
+dose_zero,A dose recorded as 0 mg (held dose),REPORTED,row or value not used,vancomycin 24.72 mg/L at 2 h is before the first recorded dose (12 h): a dose is missing or the times are on different clocks; vancomycin 13.58 mg/L at 6 h is before the first recorded dose (12 h): a dose is missing or the times are on different clocks
+dose_negative_duration,Infusion duration negative,REPORTED,patient not loaded,"infusion duration of -1 h for the dose at 0 h is outside 0.25-6 h (entered in minutes, or a continuous infusion?)"
+dose_duration_minutes,Infusion duration entered in minutes (60),REPORTED,patient not loaded,"infusion duration of 60 h for the dose at 0 h is outside 0.25-6 h (entered in minutes, or a continuous infusion?); infusion duration of 60 h for the dose at 12 h is outside 0.25-6 h (entered in minutes, or a continuous infusion?); infusion duration of 60 h for"
+no_doses,A patient has no dosing rows at all,REPORTED,patient not loaded,no dosing rows for this patient
+id_case_mismatch,Patient ID in lower case in the lab file only,REPORTED,patient not loaded,no baseline creatinine (none at or before 6 h); fewer than two usable vancomycin concentrations (0); 27 row(s) for a patient_id that is not in patients.csv (differs only in letter case from 'ICU_005'; identifiers must match exactly)
+id_trailing_space,Patient ID has a trailing space in the dosing file,REPORTED,"handled, logged",patient_id had leading or trailing spaces
+orphan_lab_rows,Lab rows for a patient who is not in patients.csv,REPORTED,row or value not used,1 row(s) for a patient_id that is not in patients.csv
+no_labs,A patient has no lab rows at all,REPORTED,patient not loaded,no baseline creatinine (none at or before 6 h); fewer than two usable vancomycin concentrations (0)
+urine_volume_in_litres,Urine volume entered in litres (0.4) instead of mL,REPORTED,row or value not used,urine volume 0.4 mL over 6 h is 0.001 mL/kg/h (volume entered in litres?)
+urine_creatinine_mmol,Urine creatinine in mmol/L under the mg/dL label (value 11.3 times too small),REPORTED,"used, flagged for checking","creatinine clearance from this collection is 10 mL/min, 0.077 times the eGFR from serum creatinine (127 mL/min): check the units of urine creatinine (mmol/L?) and volume, and the collection times"
+urine_end_before_start,Urine collection end time before its start,REPORTED,row or value not used,"urine collection from 6 to 2 h with volume 592 mL and creatinine 23.7 mg/dL is impossible (end not after start, or a zero or negative amount)"
+urine_24h_collection,A 24-hour urine collection where 4-8 h was planned,REPORTED,"used, flagged for checking",urine collection lasts 24 h; the protocol plans a timed collection of about 6 h
+conmed_unknown_class,Concomitant drug class not in the contract ('meropenem'),REPORTED,"handled, logged","drug_class 'meropenem' is not one the model uses (['cimetidine', 'piptazo', 'tmp_smx', 'steroid_dex', 'steroid_pred', 'steroid_hc', 'steroid_mpred'])"
+steroid_without_dose,A corticosteroid row with no daily dose,REPORTED,"used, flagged for checking",steroid_dex has no daily dose
+conmed_end_missing,A piperacillin-tazobactam row with no stop time,REPORTED,"used, flagged for checking",piptazo has no stop time
+required_column_renamed,Column 'dose_mg' renamed to 'dose',REJECTED,nothing loaded until fixed,"dosing.csv is missing required column(s) ['dose_mg']; it has ['patient_id', 'start_h', 'duration_h', 'dose']. Column names must match the data contract exactly."
+blank_rows,Blank rows at the end of the lab file,HARMLESS,,

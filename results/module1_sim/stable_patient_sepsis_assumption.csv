@@ -1,0 +1,4 @@
+Setting,GFR_first_hour_mL_min,GFR_last_hour_mL_min,Apparent_GFR_fall_pct
+Primary analysis (sepsis-related fall in creatinine generation assumed),22.564595508019146,20.24651881456502,10.273070007527119
+No sepsis-related fall in creatinine generation assumed,22.598223252301057,22.045406645106702,2.4462835021247242
+GFR process reverts to the patient's own level,20.53793488870551,18.04191196958578,12.153232214658427

@@ -1,0 +1,19 @@
+Characteristic,Cohort,Value
+Patients,Virtual cohort,150
+"Age, years",Virtual cohort,51 (26 to 74)
+"Women, n (%)",Virtual cohort,69 (46)
+"Weight, kg",Virtual cohort,57.5 (40.5 to 73.8)
+"Baseline serum creatinine, mg/dL",Virtual cohort,0.45 (0.20 to 1.36)
+"Baseline GFR, mL/min",Virtual cohort,89 (26 to 153)
+Vancomycin concentrations per patient,Virtual cohort,8
+"Concentrations from 48 h, all patients",Virtual cohort,750
+"Clearance changed by at least 25% between day 1 and days 4 to 5, n (%)",Virtual cohort,89 (59)
+Patients,Mock cohort,35
+"Age, years",Mock cohort,54 (33 to 80)
+"Women, n (%)",Mock cohort,12 (34)
+"Weight, kg",Mock cohort,61.8 (40.5 to 82.1)
+"Baseline serum creatinine, mg/dL",Mock cohort,0.39 (0.19 to 1.22)
+"Baseline GFR, mL/min",Mock cohort,not recorded in the files
+Vancomycin concentrations per patient,Mock cohort,9 (8 to 9)
+"Concentrations from 48 h, all patients",Mock cohort,169
+"Clearance changed by at least 25% between day 1 and days 4 to 5, n (%)",Mock cohort,"24 (69), from each patient's own fit (calibration report)"

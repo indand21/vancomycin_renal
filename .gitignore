@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest_tmp/
+*.egg-info/
+.venv/
+
+# Patient data must never be committed; only the simulated example cohort is tracked
+data/*
+!data/example_icu35/
